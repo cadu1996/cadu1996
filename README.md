@@ -8,11 +8,11 @@ I work in English and Portuguese and am open to **remote roles from Brazil**.
 
 ## Selected projects
 
-These learning projects show how I approach orchestration, storage and data modeling.
+Each project includes local tests with synthetic data. You can run them without an AWS account.
 
 ### [Orchestrating a music analytics pipeline](https://github.com/cadu1996/sparkify-data-pipeline)
 
-An [Airflow DAG](https://github.com/cadu1996/sparkify-data-pipeline/blob/main/dags/etl_dag.py) stages music streaming data from Amazon S3, loads fact and dimension tables in Redshift, then runs a [custom quality check](https://github.com/cadu1996/sparkify-data-pipeline/blob/main/plugins/operators/data_quality.py) that fails the task if a target table is empty.
+An [Airflow DAG](https://github.com/cadu1996/sparkify-data-pipeline/blob/main/dags/etl_dag.py) stages music streaming data from Amazon S3, loads fact and dimension tables in Redshift, then runs a [custom quality check](https://github.com/cadu1996/sparkify-data-pipeline/blob/main/plugins/operators/data_quality.py) that fails the task if a target table is empty. A [replay test](https://github.com/cadu1996/sparkify-data-pipeline/blob/main/tests/test_replay.py) checks that loading the same batch twice preserves the play count.
 
 ### [Building a data lake with PySpark](https://github.com/cadu1996/sparkify-data-lake)
 
@@ -20,7 +20,7 @@ The [ETL script](https://github.com/cadu1996/sparkify-data-lake/blob/main/etl.py
 
 ### [Analyzing IMDb ratings](https://github.com/cadu1996/capstone-project)
 
-This project brings together IMDb titles, episodes and ratings in a Redshift star schema. The README walks through the source data, the pipeline design and how to scale the workload.
+The pipeline validates compressed IMDb files before uploading them to S3. A [Redshift query](https://github.com/cadu1996/capstone-project/blob/main/sql/top_episodes.sql) finds the highest-rated episode of each series among episodes with at least 1,000 votes.
 
 ## Production experience
 
